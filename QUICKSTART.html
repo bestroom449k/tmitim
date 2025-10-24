@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tmitim 실행 가이드</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .container {
+            background: rgba(255,255,255,0.95);
+            color: #333;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #FF6B35;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        .step {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 5px solid #FF6B35;
+        }
+        .step h2 {
+            margin-top: 0;
+            color: #FF6B35;
+        }
+        code {
+            background: #2d3748;
+            color: #68d391;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+        .success {
+            background: #d4edda;
+            border: 2px solid #28a745;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .qr-box {
+            text-align: center;
+            padding: 30px;
+            background: white;
+            border: 3px dashed #FF6B35;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔥 Tmitim 앱 실행하기</h1>
+        <p style="font-size: 18px; color: #666;">React Native 앱을 스마트폰에서 실행하세요!</p>
+        
+        <div class="success">
+            <strong>✅ Expo 개발 서버가 실행 중입니다!</strong><br>
+            새로 열린 CMD 창을 확인하세요.
+        </div>
+
+        <div class="step">
+            <h2>1️⃣ Expo Go 앱 설치</h2>
+            <p>스마트폰에 Expo Go 앱을 다운로드하세요:</p>
+            <ul>
+                <li><strong>Android:</strong> Google Play에서 "Expo Go" 검색</li>
+                <li><strong>iOS:</strong> App Store에서 "Expo Go" 검색</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>2️⃣ QR 코드 스캔</h2>
+            <div class="qr-box">
+                <p style="font-size: 20px; margin: 0;"><strong>📱 CMD 창의 QR 코드를 스캔하세요!</strong></p>
+                <p style="color: #666; margin-top: 10px;">Expo Go 앱 → "Scan QR Code" 버튼</p>
+            </div>
+        </div>
+
+        <div class="step">
+            <h2>3️⃣ 앱 실행!</h2>
+            <p>QR 코드를 스캔하면 앱이 자동으로 로드되고 실행됩니다! 🎉</p>
+            <p><strong>주요 기능:</strong></p>
+            <ul>
+                <li>🌡️ 실시간 온도 게이지</li>
+                <li>📱 폰 ON/OFF 토글</li>
+                <li>🎨 색상 변화 시스템</li>
+                <li>⚠️ 잠금 경고</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h2>💡 팁</h2>
+            <ul>
+                <li>CMD 창에서 <code>r</code> 키를 누르면 앱 리로드</li>
+                <li>앱을 흔들면 개발자 메뉴가 열립니다</li>
+                <li><code>Ctrl+C</code>로 서버 종료</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg width="1024" height="1024" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" fill="#FF6B35"/>
+  <circle cx="512" cy="512" r="400" fill="white"/>
+  <text x="512" y="600" font-size="200" fill="#FF6B35" text-anchor="middle" font-family="Arial">🔥</text>
+</svg>
