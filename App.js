@@ -1,59 +1,27 @@
 import React from 'react';
 import { StatusBar } from 'expo-status-bar';
 import { NavigationContainer } from '@react-navigation/native';
-import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import StartScreen from './src/screens/StartScreen';
 import MainScreen from './src/screens/MainScreen';
-import { Ionicons } from '@expo/vector-icons';
+import GoalScreen from './src/screens/GoalScreen';
 
-const Tab = createBottomTabNavigator();
+const Stack = createNativeStackNavigator();
 
 export default function App() {
   return (
     <NavigationContainer>
       <StatusBar style="auto" />
-      <Tab.Navigator
-        screenOptions={({ route }) => ({
-          tabBarIcon: ({ focused, color, size }) => {
-            let iconName;
-
-            if (route.name === 'Home') {
-              iconName = focused ? 'flame' : 'flame-outline';
-            } else if (route.name === 'Stats') {
-              iconName = focused ? 'stats-chart' : 'stats-chart-outline';
-            } else if (route.name === 'Rewards') {
-              iconName = focused ? 'gift' : 'gift-outline';
-            } else if (route.name === 'Items') {
-              iconName = focused ? 'cube' : 'cube-outline';
-            }
-
-            return <Ionicons name={iconName} size={size} color={color} />;
-          },
-          tabBarActiveTintColor: '#FF6B35',
-          tabBarInactiveTintColor: 'gray',
+      <Stack.Navigator
+        initialRouteName="Start"
+        screenOptions={{
           headerShown: false,
-        })}
+        }}
       >
-        <Tab.Screen 
-          name="Home" 
-          component={MainScreen} 
-          options={{ title: '홈' }}
-        />
-        <Tab.Screen 
-          name="Stats" 
-          component={MainScreen} 
-          options={{ title: '통계' }}
-        />
-        <Tab.Screen 
-          name="Rewards" 
-          component={MainScreen} 
-          options={{ title: '보상' }}
-        />
-        <Tab.Screen 
-          name="Items" 
-          component={MainScreen} 
-          options={{ title: '아이템' }}
-        />
-      </Tab.Navigator>
+        <Stack.Screen name="Start" component={StartScreen} />
+        <Stack.Screen name="Main" component={MainScreen} />
+        <Stack.Screen name="Goal" component={GoalScreen} />
+      </Stack.Navigator>
     </NavigationContainer>
   );
 }
